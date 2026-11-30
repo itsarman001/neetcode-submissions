@@ -55,6 +55,13 @@ Python For Beginners/python-hello-world/submission-0.py
 | --- | ---------------- | ---------- | ----- | ------------------------------------------------------------ |
 | 125 | Valid Palindrome | Easy       | —     | [code](./Data%20Structures%20%26%20Algorithms/is-palindrome) |
 
+### Binary Search
+
+| #   | Problem                | Difficulty | Notes                                                                                                                                               | Code                                                                  |
+| --- | ---------------------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| 704 | Binary Search          | Easy       | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/binary-search/0704-binary-search.md)         | [code](./Data%20Structures%20%26%20Algorithms/binary-search)          |
+| 35  | Search Insert Position | Easy       | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/binary-search/0035-search-insert-position.md) | [code](./Data%20Structures%20%26%20Algorithms/search-insert-position) |
+
 ---
 
 ## How GitHub Sync works
