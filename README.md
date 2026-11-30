@@ -6,32 +6,25 @@
 
 ## What is this?
 
-[NeetCode.io](https://neetcode.io) is a coding interview preparation platform featuring curated problems, video solutions, and an in-browser code editor. This repository is automatically populated with your accepted (or all) solutions using the **GitHub Sync** feature.
+This repository holds solutions to [NeetCode](https://neetcode.io) problems, pushed here automatically through NeetCode's GitHub Sync.
 
----
-
-## How GitHub Sync works
-
-1. **Connect your GitHub account** on [neetcode.io/profile/github](https://neetcode.io/profile/github).
-2. **Auto-commit** — every time you submit a solution on NeetCode, it is pushed here automatically (configurable by status).
-3. **Bulk Sync** — push all your past solutions at once from the GitHub settings page.
-4. **Manual sync** — from the submission history panel on any problem page, sync or remove individual submissions.
+The code lives here. The reasoning behind each solution lives in my digital garden: [learning-in-public](https://github.com/itsarman001/learning-in-public).
 
 ---
 
 ## Repository structure
 
-Solutions are organized by topic folder, then problem ID. Each submission is stored as a separate file:
+Solutions are grouped by topic folder, then by problem. Every submission is saved as its own file, so the number in the filename tells you the attempt order:
 
 ```
 <topic-folder>/
   <problem-id>/
-    submission-0.<ext>   ← first submission
-    submission-1.<ext>   ← second submission
-    ...
+    submission-0.js   ← first attempt
+    submission-1.js   ← later attempt
 ```
 
 **Example:**
+
 ```
 Data Structures & Algorithms/two-integer-sum/submission-0.py
 Data Structures & Algorithms/binary-search/submission-0.ts
@@ -40,33 +33,48 @@ Python For Beginners/python-hello-world/submission-0.py
 
 ---
 
-## Supported languages
+## Index
 
-| Language | Extension |
-|---|---|
-| Python | `.py` |
-| JavaScript | `.js` |
-| TypeScript | `.ts` |
-| Java | `.java` |
-| C++ | `.cpp` |
-| C# | `.cs` |
-| Go | `.go` |
-| Rust | `.rs` |
-| Kotlin | `.kt` |
-| Swift | `.swift` |
-| SQL | `.sql` |
+### Arrays & Hashing
+
+| #   | Problem                      | Difficulty | Notes                                                                                                                                                 | Code                                                                             |
+| --- | ---------------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| 1   | Two Sum                      | Easy       | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0001-two-sum.md)                      | [code](./Data%20Structures%20%26%20Algorithms/two-integer-sum)                   |
+| 217 | Contains Duplicate           | Easy       | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0217-contains-duplicate.md)           | [code](./Data%20Structures%20%26%20Algorithms/duplicate-integer)                 |
+| 242 | Valid Anagram                | Easy       | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0242-valid-anagram.md)                | [code](./Data%20Structures%20%26%20Algorithms/is-anagram)                        |
+| 49  | Group Anagrams               | Medium     | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0049-group-anagrams.md)               | [code](./Data%20Structures%20%26%20Algorithms/anagram-groups)                    |
+| 347 | Top K Frequent Elements      | Medium     | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0347-top-k-frequent-elements.md)      | [code](./Data%20Structures%20%26%20Algorithms/top-k-elements-in-list)            |
+| 238 | Product of Array Except Self | Medium     | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0238-product-of-array-except-self.md) | [code](./Data%20Structures%20%26%20Algorithms/products-of-array-discluding-self) |
+| 271 | Encode and Decode Strings    | Medium     | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0271-encode-and-decode-strings.md)    | [code](./Data%20Structures%20%26%20Algorithms/string-encode-and-decode)          |
+| 36  | Valid Sudoku                 | Medium     | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0036-valid-sudoku.md)                 | [code](./Data%20Structures%20%26%20Algorithms/valid-sudoku)                      |
+| 128 | Longest Consecutive Sequence | Medium     | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0128-longest-consecutive-sequence.md) | [code](./Data%20Structures%20%26%20Algorithms/longest-consecutive-sequence)      |
+
+### Two Pointers
+
+| #   | Problem          | Difficulty | Notes | Code                                                         |
+| --- | ---------------- | ---------- | ----- | ------------------------------------------------------------ |
+| 125 | Valid Palindrome | Easy       | —     | [code](./Data%20Structures%20%26%20Algorithms/is-palindrome) |
+
+---
+
+## How GitHub Sync works
+
+1. **Connect** — link your GitHub account at [neetcode.io/profile/github](https://neetcode.io/profile/github).
+2. **Auto-commit** — each submission on NeetCode is pushed here automatically. You can sync every submission or only accepted ones.
+3. **Bulk sync** — push all your earlier solutions in one go from the GitHub settings page.
+4. **Manual sync** — from the submission history on any problem page, sync or remove individual submissions.
 
 ---
 
 ## Settings
 
-Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io/profile/github):
+Manage sync preferences at [neetcode.io/profile/github](https://neetcode.io/profile/github):
 
-- **Auto-commit toggle** — enable or disable automatic commits on submission
-- **Status filter** — sync all submissions or accepted only
+- **Auto-commit** — turn automatic commits on or off
+- **Status filter** — sync all submissions or accepted ones only
 - **Rename repository** — rename this repo or start fresh with a new one
-- **Bulk Sync** — push all past solutions at once (rate-limited)
+- **Bulk sync** — push all past solutions at once (rate-limited)
 
 ---
 
-*Generated by [NeetCode GitHub Integration](https://neetcode.io)*
+_Generated by [NeetCode GitHub Integration](https://neetcode.io)_
