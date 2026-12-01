@@ -1,0 +1,31 @@
+# Solutions Index
+
+> Generated from `index.json` by `scripts/build-index.mjs`. Do not edit by hand.
+
+### Arrays & Hashing
+
+| # | Problem | Difficulty | Notes | Code |
+| --- | --- | --- | --- | --- |
+| 0001 | Two Sum | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0001-two-sum.md) | [code](./Data%20Structures%20%26%20Algorithms/two-integer-sum) |
+| 0217 | Contains Duplicate | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0217-contains-duplicate.md) | [code](./Data%20Structures%20%26%20Algorithms/duplicate-integer) |
+| 0242 | Valid Anagram | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0242-valid-anagram.md) | [code](./Data%20Structures%20%26%20Algorithms/is-anagram) |
+| 0049 | Group Anagrams | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0049-group-anagrams.md) | [code](./Data%20Structures%20%26%20Algorithms/anagram-groups) |
+| 0347 | Top K Frequent Elements | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0347-top-k-frequent-elements.md) | [code](./Data%20Structures%20%26%20Algorithms/top-k-elements-in-list) |
+| 0238 | Product of Array Except Self | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0238-product-of-array-except-self.md) | [code](./Data%20Structures%20%26%20Algorithms/products-of-array-discluding-self) |
+| 0271 | Encode and Decode Strings | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0271-encode-and-decode-strings.md) | [code](./Data%20Structures%20%26%20Algorithms/string-encode-and-decode) |
+| 0036 | Valid Sudoku | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0036-valid-sudoku.md) | [code](./Data%20Structures%20%26%20Algorithms/valid-sudoku) |
+| 0128 | Longest Consecutive Sequence | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/arrays/0128-longest-consecutive-sequence.md) | [code](./Data%20Structures%20%26%20Algorithms/longest-consecutive-sequence) |
+
+### Two Pointers
+
+| # | Problem | Difficulty | Notes | Code |
+| --- | --- | --- | --- | --- |
+| 0125 | Valid Palindrome | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers/0125-valid-palindrome.md) | [code](./Data%20Structures%20%26%20Algorithms/is-palindrome) |
+| 0167 | Two Sum II - Input Array Is Sorted | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers/0167-two-sum-ii-input-array-is-sorted.md) | [code](./Data%20Structures%20%26%20Algorithms/two-integer-sum-ii) |
+
+### Binary Search
+
+| # | Problem | Difficulty | Notes | Code |
+| --- | --- | --- | --- | --- |
+| 0704 | Binary Search | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/binary-search/0704-binary-search.md) | [code](./Data%20Structures%20%26%20Algorithms/binary-search) |
+| 0035 | Search Insert Position | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/binary-search/0035-search-insert-position.md) | [code](./Data%20Structures%20%26%20Algorithms/search-insert-position) |
