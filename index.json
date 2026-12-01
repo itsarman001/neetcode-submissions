@@ -3,31 +3,114 @@
     "section": "Arrays & Hashing",
     "dir": "arrays",
     "items": [
-      { "id": "0001", "title": "Two Sum", "diff": "Easy", "code": "two-integer-sum" },
-      { "id": "0217", "title": "Contains Duplicate", "diff": "Easy", "code": "duplicate-integer" },
-      { "id": "0242", "title": "Valid Anagram", "diff": "Easy", "code": "is-anagram" },
-      { "id": "0049", "title": "Group Anagrams", "diff": "Medium", "code": "anagram-groups" },
-      { "id": "0347", "title": "Top K Frequent Elements", "diff": "Medium", "code": "top-k-elements-in-list" },
-      { "id": "0238", "title": "Product of Array Except Self", "diff": "Medium", "code": "products-of-array-discluding-self" },
-      { "id": "0271", "title": "Encode and Decode Strings", "diff": "Medium", "code": "string-encode-and-decode" },
-      { "id": "0036", "title": "Valid Sudoku", "diff": "Medium", "code": "valid-sudoku" },
-      { "id": "0128", "title": "Longest Consecutive Sequence", "diff": "Medium", "code": "longest-consecutive-sequence" }
+      {
+        "id": "0001",
+        "title": "Two Sum",
+        "diff": "Easy",
+        "code": "two-integer-sum"
+      },
+      {
+        "id": "0217",
+        "title": "Contains Duplicate",
+        "diff": "Easy",
+        "code": "duplicate-integer"
+      },
+      {
+        "id": "0242",
+        "title": "Valid Anagram",
+        "diff": "Easy",
+        "code": "is-anagram"
+      },
+      {
+        "id": "0049",
+        "title": "Group Anagrams",
+        "diff": "Medium",
+        "code": "anagram-groups"
+      },
+      {
+        "id": "0347",
+        "title": "Top K Frequent Elements",
+        "diff": "Medium",
+        "code": "top-k-elements-in-list"
+      },
+      {
+        "id": "0238",
+        "title": "Product of Array Except Self",
+        "diff": "Medium",
+        "code": "products-of-array-discluding-self"
+      },
+      {
+        "id": "0271",
+        "title": "Encode and Decode Strings",
+        "diff": "Medium",
+        "code": "string-encode-and-decode"
+      },
+      {
+        "id": "0036",
+        "title": "Valid Sudoku",
+        "diff": "Medium",
+        "code": "valid-sudoku"
+      },
+      {
+        "id": "0128",
+        "title": "Longest Consecutive Sequence",
+        "diff": "Medium",
+        "code": "longest-consecutive-sequence"
+      }
     ]
   },
   {
     "section": "Two Pointers",
     "dir": "two-pointers",
     "items": [
-      { "id": "0125", "title": "Valid Palindrome", "diff": "Easy", "code": "is-palindrome" },
-      { "id": "0167", "title": "Two Sum II - Input Array Is Sorted", "diff": "Medium", "code": "two-integer-sum-ii" }
+      {
+        "id": "0125",
+        "title": "Valid Palindrome",
+        "diff": "Easy",
+        "code": "is-palindrome"
+      },
+      {
+        "id": "0167",
+        "title": "Two Sum II - Input Array Is Sorted",
+        "diff": "Medium",
+        "code": "two-integer-sum-ii"
+      }
+    ]
+  },
+  {
+    "section": "Two Pointers 2",
+    "dir": "two-pointers-2",
+    "items": [
+      {
+        "id": "0125",
+        "title": "Valid Palindrome",
+        "diff": "Easy",
+        "code": "is-palindrome"
+      },
+      {
+        "id": "0167",
+        "title": "Two Sum II - Input Array Is Sorted",
+        "diff": "Medium",
+        "code": "two-integer-sum-ii"
+      }
     ]
   },
   {
     "section": "Binary Search",
     "dir": "binary-search",
     "items": [
-      { "id": "0704", "title": "Binary Search", "diff": "Easy", "code": "binary-search" },
-      { "id": "0035", "title": "Search Insert Position", "diff": "Easy", "code": "search-insert-position" }
+      {
+        "id": "0704",
+        "title": "Binary Search",
+        "diff": "Easy",
+        "code": "binary-search"
+      },
+      {
+        "id": "0035",
+        "title": "Search Insert Position",
+        "diff": "Easy",
+        "code": "search-insert-position"
+      }
     ]
   }
 ]
