@@ -23,13 +23,6 @@
 | 0125 | Valid Palindrome | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers/0125-valid-palindrome.md) | [code](./Data%20Structures%20%26%20Algorithms/is-palindrome) |
 | 0167 | Two Sum II - Input Array Is Sorted | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers/0167-two-sum-ii-input-array-is-sorted.md) | [code](./Data%20Structures%20%26%20Algorithms/two-integer-sum-ii) |
 
-### Two Pointers 2
-
-| # | Problem | Difficulty | Notes | Code |
-| --- | --- | --- | --- | --- |
-| 0125 | Valid Palindrome | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers-2/0125-valid-palindrome.md) | [code](./Data%20Structures%20%26%20Algorithms/is-palindrome) |
-| 0167 | Two Sum II - Input Array Is Sorted | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers-2/0167-two-sum-ii-input-array-is-sorted.md) | [code](./Data%20Structures%20%26%20Algorithms/two-integer-sum-ii) |
-
 ### Binary Search
 
 | # | Problem | Difficulty | Notes | Code |
