@@ -1,0 +1,35 @@
+name: Build index
+
+on:
+  push:
+    branches: [main, develop]
+    paths:
+      - index.json
+      - scripts/build-index.mjs
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - run: node scripts/build-index.mjs
+
+      - name: Commit INDEX.md if it changed
+        run: |
+          if [ -n "$(git status --porcelain INDEX.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add INDEX.md
+            git commit -m "chore: rebuild INDEX.md"
+            git push
+          else
+            echo "INDEX.md already up to date"
+          fi
