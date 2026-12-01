@@ -78,24 +78,6 @@
     ]
   },
   {
-    "section": "Two Pointers 2",
-    "dir": "two-pointers-2",
-    "items": [
-      {
-        "id": "0125",
-        "title": "Valid Palindrome",
-        "diff": "Easy",
-        "code": "is-palindrome"
-      },
-      {
-        "id": "0167",
-        "title": "Two Sum II - Input Array Is Sorted",
-        "diff": "Medium",
-        "code": "two-integer-sum-ii"
-      }
-    ]
-  },
-  {
     "section": "Binary Search",
     "dir": "binary-search",
     "items": [
