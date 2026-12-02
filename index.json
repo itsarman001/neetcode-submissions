@@ -74,6 +74,12 @@
         "title": "Two Sum II - Input Array Is Sorted",
         "diff": "Medium",
         "code": "two-integer-sum-ii"
+      },
+      {
+        "id": "0015",
+        "title": "3Sum",
+        "diff": "Medium",
+        "code": "three-integer-sum"
       }
     ]
   },

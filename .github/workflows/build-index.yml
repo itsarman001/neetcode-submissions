@@ -2,7 +2,7 @@ name: Build index
 
 on:
   push:
-    branches: [main, develop]
+    branches: [main]
     paths:
       - index.json
       - scripts/build-index.mjs
