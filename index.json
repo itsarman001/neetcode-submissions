@@ -80,6 +80,18 @@
         "title": "3Sum",
         "diff": "Medium",
         "code": "three-integer-sum"
+      },
+      {
+        "id": "0011",
+        "title": "Container With Most Water",
+        "diff": "Medium",
+        "code": "max-water-container"
+      },
+      {
+        "id": "0042",
+        "title": "Trapping Rain Water",
+        "diff": "Hard",
+        "code": "trapping-rain-water"
       }
     ]
   },
