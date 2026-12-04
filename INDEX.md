@@ -23,6 +23,8 @@
 | 0125 | Valid Palindrome | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers/0125-valid-palindrome.md) | [code](./Data%20Structures%20%26%20Algorithms/is-palindrome) |
 | 0167 | Two Sum II - Input Array Is Sorted | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers/0167-two-sum-ii-input-array-is-sorted.md) | [code](./Data%20Structures%20%26%20Algorithms/two-integer-sum-ii) |
 | 0015 | 3Sum | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers/0015-3sum.md) | [code](./Data%20Structures%20%26%20Algorithms/three-integer-sum) |
+| 0011 | Container With Most Water | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers/0011-container-with-most-water.md) | [code](./Data%20Structures%20%26%20Algorithms/max-water-container) |
+| 0042 | Trapping Rain Water | Hard | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers/0042-trapping-rain-water.md) | [code](./Data%20Structures%20%26%20Algorithms/trapping-rain-water) |
 
 ### Binary Search
 
