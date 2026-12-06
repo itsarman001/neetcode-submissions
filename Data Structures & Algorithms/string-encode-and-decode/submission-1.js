@@ -6,6 +6,7 @@ class Solution {
     encode(strs) {
         let encodedString = "";
         const delimiter = String.fromCharCode(256);
+      
         for (let str of strs) {
             const len = str.length;
             encodedString += `${len}${delimiter}${str}`;
@@ -20,12 +21,14 @@ class Solution {
      */
     decode(str) {
         const decodedStr = [];
+
+        const delimiter = String.fromCharCode(256);
         let i = 0;
 
         while (i < str.length) {
             let j = i;
 
-            while (str[j] !== String.fromCharCode(256)) j++;
+            while (str[j] !== delimiter) j++;
 
             const len = Number(str.slice(i, j));
             const trimStart = j + 1;
