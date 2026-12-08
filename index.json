@@ -96,6 +96,24 @@
     ]
   },
   {
+    "section": "Sliding Window",
+    "dir": "sliding-window",
+    "items": [
+      {
+        "id": "0121",
+        "title": "Best Time to Buy and Sell Stock",
+        "diff": "Easy",
+        "code": "buy-and-sell-crypto"
+      },
+      {
+        "id": "0003",
+        "title": "Longest Substring Without Repeating Characters",
+        "diff": "Medium",
+        "code": "longest-substring-without-duplicates"
+      }
+    ]
+  },
+  {
     "section": "Binary Search",
     "dir": "binary-search",
     "items": [
