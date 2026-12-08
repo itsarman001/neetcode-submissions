@@ -26,6 +26,13 @@
 | 0011 | Container With Most Water | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers/0011-container-with-most-water.md) | [code](./Data%20Structures%20%26%20Algorithms/max-water-container) |
 | 0042 | Trapping Rain Water | Hard | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/two-pointers/0042-trapping-rain-water.md) | [code](./Data%20Structures%20%26%20Algorithms/trapping-rain-water) |
 
+### Sliding Window
+
+| # | Problem | Difficulty | Notes | Code |
+| --- | --- | --- | --- | --- |
+| 0121 | Best Time to Buy and Sell Stock | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/sliding-window/0121-best-time-to-buy-and-sell-stock.md) | [code](./Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto) |
+| 0003 | Longest Substring Without Repeating Characters | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/sliding-window/0003-longest-substring-without-repeating-characters.md) | [code](./Data%20Structures%20%26%20Algorithms/longest-substring-without-duplicates) |
+
 ### Binary Search
 
 | # | Problem | Difficulty | Notes | Code |
