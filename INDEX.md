@@ -32,6 +32,7 @@
 | --- | --- | --- | --- | --- |
 | 0121 | Best Time to Buy and Sell Stock | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/sliding-window/0121-best-time-to-buy-and-sell-stock.md) | [code](./Data%20Structures%20%26%20Algorithms/buy-and-sell-crypto) |
 | 0003 | Longest Substring Without Repeating Characters | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/sliding-window/0003-longest-substring-without-repeating-characters.md) | [code](./Data%20Structures%20%26%20Algorithms/longest-substring-without-duplicates) |
+| 0424 | Longest Repeating Substring With Replacemen | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/sliding-window/0424-longest-repeating-substring-with-replacemen.md) | [code](./Data%20Structures%20%26%20Algorithms/longest-repeating-substring-with-replacement) |
 
 ### Binary Search
 
