@@ -110,6 +110,12 @@
         "title": "Longest Substring Without Repeating Characters",
         "diff": "Medium",
         "code": "longest-substring-without-duplicates"
+      },
+      {
+        "id": "0424",
+        "title": "Longest Repeating Substring With Replacemen",
+        "diff": "Medium",
+        "code": "longest-repeating-substring-with-replacement"
       }
     ]
   },
