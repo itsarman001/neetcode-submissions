@@ -113,9 +113,15 @@
       },
       {
         "id": "0424",
-        "title": "Longest Repeating Substring With Replacemen",
+        "title": "Longest Repeating Substring With Replacement",
         "diff": "Medium",
         "code": "longest-repeating-substring-with-replacement"
+      },
+      {
+        "id": "0567",
+        "title": "Permutation in String",
+        "diff": "Medium",
+        "code": "permutation-string"
       }
     ]
   },
