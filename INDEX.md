@@ -40,4 +40,6 @@
 | # | Problem | Difficulty | Notes | Code |
 | --- | --- | --- | --- | --- |
 | 0704 | Binary Search | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/binary-search/0704-binary-search.md) | [code](./Data%20Structures%20%26%20Algorithms/binary-search) |
+| 0074 | Search a 2D Matrix | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/binary-search/0074-search-a-2d-matrix.md) | [code](./Data%20Structures%20%26%20Algorithms/search-2d-matrix) |
+| 0875 | Koko Eating Bananas | Medium | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/binary-search/0875-koko-eating-bananas.md) | [code](./Data%20Structures%20%26%20Algorithms/eating-bananas) |
 | 0035 | Search Insert Position | Easy | [notes](https://github.com/itsarman001/learning-in-public/blob/main/interview-prep/dsa/practice/leetcode/binary-search/0035-search-insert-position.md) | [code](./Data%20Structures%20%26%20Algorithms/search-insert-position) |
