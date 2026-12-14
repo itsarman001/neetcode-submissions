@@ -136,6 +136,18 @@
         "code": "binary-search"
       },
       {
+        "id": "0074",
+        "title": "Search a 2D Matrix",
+        "diff": "Medium",
+        "code": "search-2d-matrix"
+      },
+      {
+        "id": "0875",
+        "title": "Koko Eating Bananas",
+        "diff": "Medium",
+        "code": "eating-bananas"
+      },
+      {
         "id": "0035",
         "title": "Search Insert Position",
         "diff": "Easy",
